@@ -53,6 +53,39 @@ body {
   color: var(--muted);
 }
 
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-emergency {
+  background-color: #c62828;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(198, 40, 40, 0.25);
+}
+
+.btn-emergency:active {
+  background-color: #a91f1f;
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);

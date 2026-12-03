@@ -40,6 +40,11 @@
     document.getElementById('display-phone').textContent = data.phone;
     document.getElementById('display-emergency').textContent = data.emergencyContact;
     document.getElementById('display-doctor').textContent = data.doctorContact;
+
+    var callBtn = document.getElementById('call-emergency-btn');
+    if (callBtn && data.emergencyContact) {
+      callBtn.setAttribute('href', 'tel:' + data.emergencyContact.replace(/\s+/g, ''));
+    }
   }
 
   var currentData = loadData();
